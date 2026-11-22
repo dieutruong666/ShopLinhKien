@@ -1,0 +1,12 @@
+Test visual:
+user: test@gmail.com
+pass: 123
+OTP: 123456
+
+sys.SQL
+user: sys
+pass: sys
+
+ShopBanHang.SQL
+User: SHOPBANHANG
+Pass: Shop123456
